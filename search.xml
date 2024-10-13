@@ -3,14 +3,15 @@
   <entry>
     <title>ZBNBLOG必看公告</title>
     <url>/2024/08/04/45/</url>
-    <content><![CDATA[<h1 id="ZBNBLOG公告"><a href="#ZBNBLOG公告" class="headerlink" title="ZBNBLOG公告"></a>ZBNBLOG公告</h1><p>版本：1.2—&gt;更新日期：2024-09-16</p>
+    <content><![CDATA[<h1 id="ZBNBLOG公告"><a href="#ZBNBLOG公告" class="headerlink" title="ZBNBLOG公告"></a>ZBNBLOG公告</h1><p>版本：1.3—&gt;更新日期：2024-09.28</p>
 <hr>
-<h2 id="一-答疑解惑"><a href="#一-答疑解惑" class="headerlink" title="一. 答疑解惑"></a>一. 答疑解惑</h2><h3 id="1-关于评论区以及网络超时的问题"><a href="#1-关于评论区以及网络超时的问题" class="headerlink" title="1. 关于评论区以及网络超时的问题"></a>1. 关于评论区以及网络超时的问题</h3><ul>
+<h2 id="一-公告正文"><a href="#一-公告正文" class="headerlink" title="一. 公告正文"></a>一. 公告正文</h2><p><font style="font-size:50px;">本站点于2023年11月11日进行发布，本站点的文章均为ZBN原创，转载时需注明。</font></p>
+<h2 id="二-答疑解惑"><a href="#二-答疑解惑" class="headerlink" title="二. 答疑解惑"></a>二. 答疑解惑</h2><h3 id="1-关于评论区以及网络超时的问题"><a href="#1-关于评论区以及网络超时的问题" class="headerlink" title="1. 关于评论区以及网络超时的问题"></a>1. 关于评论区以及网络超时的问题</h3><ul>
 <li>为什么无法评论？<ul>
 <li>目前由于资金问题，导致本站点几乎所有内容都使用免费的服务，而问题也随之而来，那就是我目前已知好用的免费Web服务大多都在国外，所以很多服务在国内访问的速度都<strong>非常慢</strong>，甚至<strong>无法访问</strong>，当然了，明月使用的Gitalk评论功能也是这个问题。经过调试，终端控制台给出的错误是<code>TIME OUT</code>，所以归根到底，你无法评论的原因就是<strong><font color = "red">你的网络被“墙”了</font></strong>！</li>
 </ul>
 </li>
-<li>我该如何应对？<ul>
+<li>该如何应对？<ul>
 <li>这个问题很简单就可以解决，你可以进行<strong>科学上网</strong>（别称挂梯子、VPN）访问本站点。</li>
 </ul>
 </li>
@@ -33,11 +34,11 @@
 </ul>
 <h3 id="3-关于图像"><a href="#3-关于图像" class="headerlink" title="3. 关于图像"></a>3. 关于图像</h3><ul>
 <li>为什么很多页面图像重复？<ul>
-<li>若将全部图像长时间放在本地目录上会严重拖慢服务器运行速度，打算把图像托管到图床却由于没有比较好的长期免费图床，本站曾托管过的图片<strong>总是失效</strong>或<strong>国内被“墙”</strong>，所以经过详细考虑，最终决定尽量不在网站上使用大量图像，即使使用也仅使用很少的一部分，所以才会出现现在的“很多页面没有图，”</li>
+<li>若将全部图像长时间放在本地目录上会严重拖慢服务器运行速度，打算把图像托管到图床却由于没有比较好的长期免费图床，本站曾托管过的图片<strong>总是失效</strong>或<strong>国内被“墙”</strong>，所以经过详细考虑，最终决定尽量不在网站上使用大量图像，即使使用也仅使用很少的一部分，所以才会出现现在的“很多页面没有图”</li>
 </ul>
 </li>
 <li>为什么博客文章没有图像？<ul>
-<li>原因和上面是一样的，<em><strong>本地存储效率低，图像托管成本高</strong></em>，而且我不愿用别人文章的图片放在自己文章里。</li>
+<li>原因和上面是一样的，<em><strong>本地存储效率低，网络托管成本高</strong></em></li>
 </ul>
 </li>
 </ul>
@@ -72,7 +73,7 @@
     <url>/2024/08/01/58/</url>
     <content><![CDATA[<h1 id="Hexo安装Twikoo评论区（通用）"><a href="#Hexo安装Twikoo评论区（通用）" class="headerlink" title="Hexo安装Twikoo评论区（通用）"></a>Hexo安装Twikoo评论区（通用）</h1><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>其实本文并不只针对Hexo博客框架安装Twikoo，<em><strong>本文适用于任何需要给自己网站添加评论区的人！</strong></em><br>本文使用的是<code>Hexo框架</code>与<code>Butterfly主题</code>，并使用<code>Vercel</code>进行配置哦~<br><em><strong><font color = red>提醒：中国大陆访问本文中的Vercel和Twikoo官网及部署时大概率出现网络被“墙”的问题（网络不通），要解决这个问题，明月给你们的建议就是进行“科学上网”，对应的脚本可以到本站置顶公告文章中寻找。</font></strong></em></p>
 <h3 id="为什么选用Twikoo？"><a href="#为什么选用Twikoo？" class="headerlink" title="为什么选用Twikoo？"></a>为什么选用Twikoo？</h3><p>Twikoo是一款简洁、安全、免费的网站评论系统，支持邮箱通知管理员和垃圾评论检测，防XSS，支持限制IP发言次数，并且内嵌了一个管理面板，简单易用，所以在我建站之初便选用了Twikoo。</p>
-<h3 id="明月提醒"><a href="#明月提醒" class="headerlink" title="明月提醒"></a>明月提醒</h3><h5 id="本文章需要你有一定的Vercel和后端数据库的知识。"><a href="#本文章需要你有一定的Vercel和后端数据库的知识。" class="headerlink" title="本文章需要你有一定的Vercel和后端数据库的知识。"></a>本文章需要你有一定的Vercel和后端数据库的知识。</h5><p>详见官方页面<code>https://twikoo.js.org/backend.html#vercel-%E9%83%A8%E7%BD%B2</code>，<br>可参考官方视频教程<code>https://www.bilibili.com/video/BV1Fh411e7ZH</code>.</p>
+<h3 id="提醒"><a href="#提醒" class="headerlink" title="提醒"></a>提醒</h3><h5 id="本文章需要你有一定的Vercel和后端数据库的知识。"><a href="#本文章需要你有一定的Vercel和后端数据库的知识。" class="headerlink" title="本文章需要你有一定的Vercel和后端数据库的知识。"></a>本文章需要你有一定的Vercel和后端数据库的知识。</h5><p>详见官方页面<code>https://twikoo.js.org/backend.html#vercel-%E9%83%A8%E7%BD%B2</code>，<br>可参考官方视频教程<code>https://www.bilibili.com/video/BV1Fh411e7ZH</code>.</p>
 <h3 id="第一步：MongoDB"><a href="#第一步：MongoDB" class="headerlink" title="第一步：MongoDB"></a>第一步：MongoDB</h3><p>若想存储评论数据，当然要选择一个数据库了，那就是MongoDB！<br>首先在<code>https://www.mongodb.com/zh-cn/cloud/atlas/register</code>注册一个MongoDB账户,<br>选免费数据库，类型选择<code>Shared</code>，<br>区域选择 <code>AWS / N. Virginia (us-east-1)</code>，<br>当然了，你也可以使用Google登录。<br>全搞定之后点击<code>Connect</code>按钮。<br>连接方式选择<code>Connect your application</code>,<br>下一步安全配置请输入<code>0.0.0.0/0</code>以允许所有 IP 地址的连接，并创建数据库用户。<br>数据库的账户密码要妥善保管！<br><em><strong>并记录连接字符串！记得将其中的 <code>&lt;password&gt;</code> 修改为刚设置的账户密码！</strong></em><br><em><strong><font color = red>注意了，这一步较为麻烦，请参考官方教程视频<code>https://www.bilibili.com/video/BV1Fh411e7ZH</code>进行详细配置！</font></strong></em><br>–&gt; 到此，你获得了MongoDB数据库账户连接字符串，请记好这个字符串，在后面的步骤会用到。</p>
 <h3 id="第二步：Vercel"><a href="#第二步：Vercel" class="headerlink" title="第二步：Vercel"></a>第二步：Vercel</h3><p>Vercel是官方提供众多部署方案中最简洁且免费的部署方案了。注意，Vercel 部署的环境需配合 1.4.0 以上版本的 twikoo.js 使用，默认域名<code>*.vercel.app</code>在中国大陆访问速度较慢甚至无法访问，绑定自己的域名可以提高访问速度。<br>先在<code>https://vercel.com/signup</code>申请 Vercel 账号，<br>再在官方点击一键部署按钮或访问<code>https://vercel.com/import/project?template=https://github.com/twikoojs/twikoo/tree/main/src/server/vercel-min</code>进行部署。<br>进入面板的<code>Settings - Environment Variables</code>，添加环境变量 <code>MONGODB_URI</code>，<em><strong>值</strong></em>为前面记录的<strong>MongoDB数据库连接字符串</strong>，<br>进入 <code>Settings - Deployment Protection</code>，设置 <code>Vercel Authentication</code> 为 <code>Disabled</code>，并保存配置，<br>进入 <code>Deployments</code> , 然后在任意一项后面点击<code>更多（三个点）</code>, 然后点击 <code>Redeploy</code>, 最后点击下面的 <code>Redeploy</code>，<br>进入<code>Overview</code>，点击 <code>Domains</code>下方的链接，如果环境配置正确，可以看到 <code>“Twikoo 云函数运行正常”</code> 的提示.<br>Vercel Domains（包含 <code>https://</code> 前缀，例如 <code>https://xxx.vercel.app</code>）即为您的 Vercel 环境 id。<br>–&gt; 到此，你获得了 Vercel 环境 ID （一个网址），请记好这个环境 ID，后面要用到。<br><strong>如果你不想自己的评论系统总是被“墙”，那么可以考虑花钱买域名进行配置，当然了，明月写这篇文章是为了完全零成本的，所以不会提及到，相关配置请自行上网搜索。</strong></p>
 <h3 id="第三步：修改主题配置文件"><a href="#第三步：修改主题配置文件" class="headerlink" title="第三步：修改主题配置文件"></a>第三步：修改主题配置文件</h3><p>好了，现在我们的数据库有了，环境ID也有了，那么就可以正式开始对我们的博客配置文件<code>“_config.yml”</code>进行相关修改了。<br>打开主题的配置文件，找到评论的配置，改成使用<code>twikoo</code>，再在下方找到<code>twikoo:</code>的配置（若找不到配置请查找你所使用主题的文档），这个配置只需要修改<code>envID</code>部分为你的<code>Vercel环境ID（一个网址）</code>就行了。<br>然后进行Hexo的配置与部署就完成了！</p>
@@ -90,7 +91,7 @@
     <title>安装Parrot操作系统到VMware</title>
     <url>/2024/07/29/11/</url>
     <content><![CDATA[<h1 id="安装Parrot操作系统到VMware虚拟机"><a href="#安装Parrot操作系统到VMware虚拟机" class="headerlink" title="安装Parrot操作系统到VMware虚拟机"></a>安装Parrot操作系统到VMware虚拟机</h1><hr>
-<h2 id="本文完全原创，转载请标明原链接"><a href="#本文完全原创，转载请标明原链接" class="headerlink" title="本文完全原创，转载请标明原链接"></a>本文完全原创，转载请标明原链接</h2><p><font color="red"># 注意：阅读本文需要一定的VMware经验和计算机知识。</font></p>
+<p>注意：阅读本文需要一定的VMware经验和计算机知识。</p>
 <hr>
 <h1 id="①-安装Parrot到VMware"><a href="#①-安装Parrot到VMware" class="headerlink" title="①.安装Parrot到VMware"></a>①.安装Parrot到VMware</h1><ol>
 <li>获得镜像。 我们要安装任何一个操作系统，首要的任务当然是获得那个系统的镜像， 所以需要前往Parrot OS的官网进行下载。<br><a href="https://www.parrotsec.org/download/">【点击这里前往Parrot官网进行安装】</a><br>或前往 <a href="http://www.parrotsec.org/download">www.parrotsec.org/download</a><br>选择一个适合的版本进行下载<font color="red">（本文使用的是iso镜像）</font>，有时候可能安装速度极慢，则用IDM等工具解决此问题。<br></li>
@@ -111,10 +112,9 @@ $ sudo cp /etc/apt/sources.list.d/parrot.list /etc/apt/sources.list.d/parrot.lis
 $ sudo vim /etc/apt/sources.list.d/parrot.list  
 </code></pre>
 <p>在vim终端编辑器先点击<kbd>ESC</kbd>确保不在写入的模式，然后输入<code>:%d</code>删除所有行，再点击<kbd>A</kbd>进入输入模式，输入要改变的源并再次点击<kbd>ESC</kbd>退出输入模式，输入<code>:wq</code>保存并退出<br>注：vim终端编辑器的操作详见<br><a href="https://blog.csdn.net/u011511601/article/details/80655431">https://blog.csdn.net/u011511601/article/details/80655431</a></p>
-<hr>
 ]]></content>
       <categories>
-        <category>随笔</category>
+        <category>IT</category>
       </categories>
       <tags>
         <tag>Parrot-OS</tag>
