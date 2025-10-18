@@ -1293,7 +1293,7 @@ pre .javascript .function {
 }
 .links-of-author a::before,
 .links-of-author span.exturl::before {
-  background: #916fb1;
+  background: #6f82e9;
   border-radius: 50%;
   content: ' ';
   display: inline-block;
