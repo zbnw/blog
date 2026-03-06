@@ -3,7 +3,7 @@
   <entry>
     <title>ZBNBLOG必看公告</title>
     <url>/blog/2024/08/04/45/</url>
-    <content><![CDATA[<h1 id="ZBNBLOG公告"><a href="#ZBNBLOG公告" class="headerlink" title="ZBNBLOG公告"></a>ZBNBLOG公告</h1><p>版本：1.3—&gt;更新日期：2024-09.28</p>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\blog\assets\css\APlayer.min.css"><script src="\blog\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\blog\assets\js\Meting.min.js"></script><h1 id="ZBNBLOG公告"><a href="#ZBNBLOG公告" class="headerlink" title="ZBNBLOG公告"></a>ZBNBLOG公告</h1><p>版本：1.3—&gt;更新日期：2024-09.28</p>
 <hr>
 <h2 id="一-公告"><a href="#一-公告" class="headerlink" title="一. 公告"></a>一. 公告</h2><p>本站点于2023年11月11日进行发布，本站点的文章均为ZBN原创，转载时需注明本网站链接。</p>
 <h2 id="二-答疑解惑"><a href="#二-答疑解惑" class="headerlink" title="二. 答疑解惑"></a>二. 答疑解惑</h2><h3 id="1-关于评论区以及网络超时的问题"><a href="#1-关于评论区以及网络超时的问题" class="headerlink" title="1. 关于评论区以及网络超时的问题"></a>1. 关于评论区以及网络超时的问题</h3><ul>
@@ -70,7 +70,7 @@
   <entry>
     <title>2025 端午快乐</title>
     <url>/blog/2025/05/31/35/</url>
-    <content><![CDATA[<h1 id="端午快乐"><a href="#端午快乐" class="headerlink" title="端午快乐"></a>端午快乐</h1><p>又是一年端午，学校放了三天假，不过离阶段学业测试越来越近了，<br>今天打开电脑突然想起我还有个blog很长时间没更新了，所以回来看看并发一篇文章证明我这网站还活着。<br>我的网站是2023年双十一当天在bilibili看教程视频去GitHub-page搭建的，最早只有一行helloworld在网站标题上， 现在看来还是有感触的。<br>暑假我会发更多的文章  </p>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\blog\assets\css\APlayer.min.css"><script src="\blog\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\blog\assets\js\Meting.min.js"></script><h1 id="端午快乐"><a href="#端午快乐" class="headerlink" title="端午快乐"></a>端午快乐</h1><p>又是一年端午，学校放了三天假，不过离阶段学业测试越来越近了，<br>今天打开电脑突然想起我还有个blog很长时间没更新了，所以回来看看并发一篇文章证明我这网站还活着。<br>我的网站是2023年双十一当天在bilibili看教程视频去GitHub-page搭建的，最早只有一行helloworld在网站标题上， 现在看来还是有感触的。<br>暑假我会发更多的文章  </p>
 <p>端午快乐！</p>
 ]]></content>
       <categories>
@@ -83,7 +83,7 @@
   <entry>
     <title>Hexo博客安装Twikoo评论区</title>
     <url>/blog/2024/08/01/58/</url>
-    <content><![CDATA[<h1 id="Hexo安装Twikoo评论区（通用）"><a href="#Hexo安装Twikoo评论区（通用）" class="headerlink" title="Hexo安装Twikoo评论区（通用）"></a>Hexo安装Twikoo评论区（通用）</h1><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>其实本文并不只针对Hexo博客框架安装Twikoo，<em><strong>本文适用于任何需要给自己网站添加评论区的人！</strong></em><br>本文使用的是<code>Hexo框架</code>与<code>Butterfly主题</code>，并使用<code>Vercel</code>进行配置哦~<br><em><strong><font color = red>提醒：中国大陆访问本文中的Vercel和Twikoo官网及部署时大概率出现网络被“墙”的问题（网络不通），要解决这个问题，明月给你们的建议就是进行“科学上网”，对应的脚本可以到本站置顶公告文章中寻找。</font></strong></em></p>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\blog\assets\css\APlayer.min.css"><script src="\blog\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\blog\assets\js\Meting.min.js"></script><h1 id="Hexo安装Twikoo评论区（通用）"><a href="#Hexo安装Twikoo评论区（通用）" class="headerlink" title="Hexo安装Twikoo评论区（通用）"></a>Hexo安装Twikoo评论区（通用）</h1><h3 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h3><p>其实本文并不只针对Hexo博客框架安装Twikoo，<em><strong>本文适用于任何需要给自己网站添加评论区的人！</strong></em><br>本文使用的是<code>Hexo框架</code>与<code>Butterfly主题</code>，并使用<code>Vercel</code>进行配置哦~<br><em><strong><font color = red>提醒：中国大陆访问本文中的Vercel和Twikoo官网及部署时大概率出现网络被“墙”的问题（网络不通），要解决这个问题，明月给你们的建议就是进行“科学上网”，对应的脚本可以到本站置顶公告文章中寻找。</font></strong></em></p>
 <h3 id="为什么选用Twikoo？"><a href="#为什么选用Twikoo？" class="headerlink" title="为什么选用Twikoo？"></a>为什么选用Twikoo？</h3><p>Twikoo是一款简洁、安全、免费的网站评论系统，支持邮箱通知管理员和垃圾评论检测，防XSS，支持限制IP发言次数，并且内嵌了一个管理面板，简单易用，所以在我建站之初便选用了Twikoo。</p>
 <h3 id="提醒"><a href="#提醒" class="headerlink" title="提醒"></a>提醒</h3><h5 id="本文章需要你有一定的Vercel和后端数据库的知识。"><a href="#本文章需要你有一定的Vercel和后端数据库的知识。" class="headerlink" title="本文章需要你有一定的Vercel和后端数据库的知识。"></a>本文章需要你有一定的Vercel和后端数据库的知识。</h5><p>详见官方页面<code>https://twikoo.js.org/backend.html#vercel-%E9%83%A8%E7%BD%B2</code>，<br>可参考官方视频教程<code>https://www.bilibili.com/video/BV1Fh411e7ZH</code>.</p>
 <h3 id="第一步：MongoDB"><a href="#第一步：MongoDB" class="headerlink" title="第一步：MongoDB"></a>第一步：MongoDB</h3><p>若想存储评论数据，当然要选择一个数据库了，那就是MongoDB！<br>首先在<code>https://www.mongodb.com/zh-cn/cloud/atlas/register</code>注册一个MongoDB账户,<br>选免费数据库，类型选择<code>Shared</code>，<br>区域选择 <code>AWS / N. Virginia (us-east-1)</code>，<br>当然了，你也可以使用Google登录。<br>全搞定之后点击<code>Connect</code>按钮。<br>连接方式选择<code>Connect your application</code>,<br>下一步安全配置请输入<code>0.0.0.0/0</code>以允许所有 IP 地址的连接，并创建数据库用户。<br>数据库的账户密码要妥善保管！<br><em><strong>并记录连接字符串！记得将其中的 <code>&lt;password&gt;</code> 修改为刚设置的账户密码！</strong></em><br><em><strong><font color = red>注意了，这一步较为麻烦，请参考官方教程视频<code>https://www.bilibili.com/video/BV1Fh411e7ZH</code>进行详细配置！</font></strong></em><br>–&gt; 到此，你获得了MongoDB数据库账户连接字符串，请记好这个字符串，在后面的步骤会用到。</p>
@@ -102,7 +102,7 @@
   <entry>
     <title>安装Parrot操作系统到VMware</title>
     <url>/blog/2024/07/29/11/</url>
-    <content><![CDATA[<h1 id="安装Parrot操作系统到VMware虚拟机"><a href="#安装Parrot操作系统到VMware虚拟机" class="headerlink" title="安装Parrot操作系统到VMware虚拟机"></a>安装Parrot操作系统到VMware虚拟机</h1><hr>
+    <content><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\blog\assets\css\APlayer.min.css"><script src="\blog\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script class="meting-secondary-script-marker" src="\blog\assets\js\Meting.min.js"></script><h1 id="安装Parrot操作系统到VMware虚拟机"><a href="#安装Parrot操作系统到VMware虚拟机" class="headerlink" title="安装Parrot操作系统到VMware虚拟机"></a>安装Parrot操作系统到VMware虚拟机</h1><hr>
 <p>注意：阅读本文需要一定的VMware经验和计算机知识。</p>
 <hr>
 <h1 id="①-安装Parrot到VMware"><a href="#①-安装Parrot到VMware" class="headerlink" title="①.安装Parrot到VMware"></a>①.安装Parrot到VMware</h1><ol>
