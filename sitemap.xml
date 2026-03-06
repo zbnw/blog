@@ -83,6 +83,13 @@
 
   
   <url>
+    <loc>https://zbnw.github.io/blog/tags/%E7%AB%AF%E5%8D%88/</loc>
+    <lastmod>2026-03-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.2</priority>
+  </url>
+  
+  <url>
     <loc>https://zbnw.github.io/blog/tags/Parrot-OS/</loc>
     <lastmod>2026-03-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -118,13 +125,6 @@
   </url>
   
   <url>
-    <loc>https://zbnw.github.io/blog/tags/%E7%AB%AF%E5%8D%88/</loc>
-    <lastmod>2026-03-06</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.2</priority>
-  </url>
-  
-  <url>
     <loc>https://zbnw.github.io/blog/tags/%E5%85%AC%E5%91%8A/</loc>
     <lastmod>2026-03-06</lastmod>
     <changefreq>weekly</changefreq>
@@ -134,14 +134,14 @@
 
   
   <url>
-    <loc>https://zbnw.github.io/blog/categories/IT/</loc>
+    <loc>https://zbnw.github.io/blog/categories/%E8%8A%82%E6%97%A5/</loc>
     <lastmod>2026-03-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
   </url>
   
   <url>
-    <loc>https://zbnw.github.io/blog/categories/%E8%8A%82%E6%97%A5/</loc>
+    <loc>https://zbnw.github.io/blog/categories/IT/</loc>
     <lastmod>2026-03-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.2</priority>
